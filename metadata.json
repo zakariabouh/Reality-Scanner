@@ -1,0 +1,6 @@
+{
+  "name": "Reality Scanner AI",
+  "description": "AI-Powered Visual Intelligence & Interactive Object Exploration — Point. Discover. Understand.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
